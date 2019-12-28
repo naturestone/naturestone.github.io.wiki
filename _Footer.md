@@ -1,1 +1,1 @@
-2019 by NATURESTONE Wiki hosted on GitHub
+2019 by NATURESTONE * Wiki hosted on GitHub.com
